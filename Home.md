@@ -6,16 +6,14 @@ Please cite the following paper if using this dataset in an academic publication
 Patil, D. R., & Patil, J. B. (2017). Detection of Malicious JavaScript Code in Web Pages. Indian Journal of Science and Technology, 10(19), 1-12.
 
 BibTex:
-<pre><code>@article{lang2019wekadeeplearning4j,
-  title={WekaDeeplearning4j: A deep learning package for Weka based on Deeplearning4j},
-  author={Lang, Steven and Bravo-Marquez, Felipe and Beckham, Christopher and Hall, Mark and Frank, Eibe},
-  journal={Knowledge-Based Systems},
-  volume = "178",
-  pages = "48 - 50",
-  year = "2019",
-  issn = "0950-7051",
-  doi = "https://doi.org/10.1016/j.knosys.2019.04.013",
-  url = "http://www.sciencedirect.com/science/article/pii/S0950705119301789",
-  publisher={Elsevier}
+<pre><code>@article{drpatil2017,
+  title={Detection of Malicious JavaScript Code in Web Page},
+  author={DR Patil and JB Patil},
+  journal={Indian Journal of Science and Technology},
+  volume = "10",
+  pages = "1-12",
+  year = "2017",
+  issn = "0974-6846",
+  doi = " 10.17485/ijst/2017/v10i19/114828",
+  url = "http://www.indjst.org/index.php/indjst/article/view/114828"  
 }
-
